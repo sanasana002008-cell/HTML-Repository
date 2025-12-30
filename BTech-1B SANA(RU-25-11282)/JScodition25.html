@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num1 = parseFloat(prompt("Enter first number:"));
+        let num2 = parseFloat(prompt("Enter second number:"));
+
+        let diff1 = Math.abs(100 - num1);
+        let diff2 = Math.abs(100 - num2);
+
+        if (diff1 < diff2) {
+            console.log(num1 + " is closer to 100.");
+        } else if (diff2 < diff1) {
+            console.log(num2 + " is closer to 100.");
+        } else {
+            console.log("Both numbers are equally close to 100.");
+        }
+    </script>
+</body>
+</html>

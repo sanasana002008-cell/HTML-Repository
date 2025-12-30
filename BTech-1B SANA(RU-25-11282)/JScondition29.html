@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--Javascript program to reverse a number.-->
+    <script>
+        let number = parseInt(prompt("Enter a number:"));
+        let reversed = 0;
+        while (number !== 0) {
+            reversed = reversed * 10 + number % 10;
+            number = Math.floor(number / 10);
+        }
+        console.log("Reversed number is: " + reversed);
+    </script>
+</body>
+</html>

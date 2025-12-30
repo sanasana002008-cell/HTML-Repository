@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let purchaseAmount = prompt("Enter the purchase amount:");
+        let discount;
+
+        if (purchaseAmount >= 100) {
+            discount = 20;
+        } else if (purchaseAmount >= 50) {
+            discount = 10;
+        } else {
+            discount = 0;
+        }
+
+        console.log("The discount is: $" + discount);
+    </script>
+</body>
+</html>

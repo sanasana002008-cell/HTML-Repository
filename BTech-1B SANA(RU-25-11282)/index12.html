@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sana's Portfolio</title>
+    <link rel="stylesheet" href="style12.css">
+</head>
+<body>
+    <header>
+        <div class="name">Sana's Portfolio</div>
+        <nav>
+            <ul>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Project details</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#recommendations" class="nav-link">Recommendations</a></li>
+            </ul>
+            <div class="home-icon">
+                <a href="#top">&#127968;</a>
+            </div>
+        </nav>
+    </header>
+    <main id="top">
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <img src="profile.jpg" alt="Profile Image" class="profile-img">
+                <div class="about-text">
+                    <h3>Sana</h3>
+                    <p>I am a passionate web developer with experience in HTML, CSS, and JavaScript. I love creating interactive and user-friendly websites. Currently pursuing BTech in Computer Science.</p>
+                </div>
+            </div>
+        </section>
+        <section id="projects">
+            <h2>Project Details</h2>
+            <div class="projects-container">
+                <div class="project">
+                    <h3>E-Commerce Website</h3>
+                    <p>A fully functional e-commerce site built with HTML, CSS, and JavaScript, featuring product listings, shopping cart, and checkout process.</p>
+                </div>
+                <div class="project">
+                    <h3>Weather App</h3>
+                    <p>A responsive weather application that fetches real-time weather data using APIs and displays it in an intuitive interface.</p>
+                </div>
+                <div class="project">
+                    <h3>Portfolio Website</h3>
+                    <p>A personal portfolio website showcasing my projects, skills, and recommendations, built as a single-page application.</p>
+                </div>
+            </div>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill">
+                    <img src="html-logo.png" alt="HTML">
+                    <p>HTML5</p>
+                </div>
+                <div class="skill">
+                    <img src="css-logo.png" alt="CSS">
+                    <p>CSS3</p>
+                </div>
+                <div class="skill">
+                    <img src="js-logo.png" alt="JavaScript">
+                    <p>JavaScript</p>
+                </div>
+                <div class="skill">
+                    <img src="react-logo.png" alt="React">
+                    <p>React</p>
+                </div>
+            </div>
+        </section>
+        <section id="recommendations">
+            <h2>Recommendations</h2>
+            <div id="rec-list">
+                <div class="recommendation">
+                    <p>"Sana is an excellent developer with great attention to detail." - John Doe</p>
+                </div>
+                <div class="recommendation">
+                    <p>"Her work on the e-commerce project was outstanding." - Jane Smith</p>
+                </div>
+                <div class="recommendation">
+                    <p>"Sana has strong problem-solving skills and is a quick learner." - Bob Johnson</p>
+                </div>
+            </div>
+            <form id="rec-form">
+                <input type="text" id="rec-name" placeholder="Your Name" required>
+                <textarea id="rec-text" placeholder="Your Recommendation" required></textarea>
+                <button type="submit">Submit Recommendation</button>
+            </form>
+        </section>
+    </main>
+    <script src="script12.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num1 = parseInt(prompt("Enter the first positive integer:"));
+        let num2 = parseInt(prompt("Enter the second positive integer:"));
+        let num3 = parseInt(prompt("Enter the third positive integer:"));
+
+        let lastDigit1 = num1 % 10;
+        let lastDigit2 = num2 % 10;
+        let lastDigit3 = num3 % 10;
+
+        if (lastDigit1 === lastDigit2 && lastDigit1 === lastDigit3) {
+            console.log("true");
+        } else {
+            console.log("false");
+        }
+    </script>
+</body>
+</html>

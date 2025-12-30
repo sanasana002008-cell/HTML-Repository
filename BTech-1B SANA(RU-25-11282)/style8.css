@@ -1,0 +1,31 @@
+    /*id selector*/
+    #RED{
+        color: red;
+        background-color: yellow;
+    }
+    /*class selector*/
+    .GREEN{
+        color: green;
+        font-size: 25px;
+    }
+    /*descendent selector*/
+    .container{
+        color: blue;
+        font-size: 30px;
+    }
+    .container div p{
+        color: red;
+        font-style: italic;
+    }
+    /*group selector*/
+    p[GROUP="DIV2"]{
+        color: purple;
+        font-size: 35px;
+    }
+    /*universal selector*/
+    *BODY1{
+        background-color: lightblue;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        padding: 20px;
+    }
+ 

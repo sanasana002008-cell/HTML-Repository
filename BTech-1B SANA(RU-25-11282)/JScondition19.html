@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        for (let num = 100; num <= 999; num++) {
+            let hundreds = Math.floor(num / 100);
+            let tens = Math.floor((num % 100) / 10);
+            let units = num % 10;
+
+            let sumOfCubes = Math.pow(hundreds, 3) + Math.pow(tens, 3) + Math.pow(units, 3);
+
+            if (sumOfCubes === num) {
+                console.log(num + " is an Armstrong number.");
+            }
+        }
+    </script>
+</body>
+</html>

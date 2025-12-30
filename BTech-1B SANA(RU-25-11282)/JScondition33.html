@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let number = parseInt(prompt("Enter a number:"));
+        let hasZero = false;
+        let temp = number;
+        while (temp > 0) {
+            if (temp % 10 === 0) {
+                hasZero = true;
+                break;
+            }
+            temp = Math.floor(temp / 10);
+        }
+        if (hasZero && number !== 0) {
+            console.log(number + " is a Duck Number.");
+        } else {
+            console.log(number + " is not a Duck Number.");
+        }
+    </script>
+</body>
+</html>
